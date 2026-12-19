@@ -1,7 +1,7 @@
 ---
 title: "Talk: Demystification of Azure Policy"
 description: >-
-  Recording and slides of my Experts Live Café session (September 2025) on Azure Policy best practices:
+  Recording and slides of my Azure Policy talk (techConference Vienna and Experts Live Café, 2025) on best practices:
   effects, assignment scope, exemptions, Terraform coexistence and Enterprise Policy as Code.
 date: 2025-09-18 18:00:00 +0200
 categories: [Talks, Azure Governance]
@@ -12,6 +12,7 @@ image:
 ---
 
 > This session was recorded at **Experts Live Café, September 2025**, hosted by Experts Live Austria.
+> I also presented it at **Microsoft techConference 2025** at Messe Wien, Vienna, in June 2025.
 > I added it to the blog in December 2026 so that my earlier talks are in one place.
 > Azure Policy evolves quickly, so check the linked Microsoft documentation for anything that changed since.
 {: .prompt-info }

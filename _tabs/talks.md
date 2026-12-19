@@ -9,6 +9,7 @@ Talks, recordings and slides from community events. Newest first.
 | Date | Event | Talk | Material |
 |---|---|---|---|
 | September 2025 | Experts Live Café (Experts Live Austria) | Demystification of Azure Policy | [Write-up](/posts/demystification-of-azure-policy/) · [Recording](https://www.youtube.com/watch?v=rBGf8obliMY&t=6269s) · [Slides](/assets/slides/2025-09-demystify-azure-policy.pdf) |
+| June 2025 | [Microsoft techConference 2025](https://www.techconference.at/), Messe Wien, Vienna | Demystification of Azure Policy | [Write-up](/posts/demystification-of-azure-policy/) · [Slides](/assets/slides/2025-09-demystify-azure-policy.pdf) |
 
 ## Training
 

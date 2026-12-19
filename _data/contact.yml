@@ -3,10 +3,9 @@
 - type: github
   icon: "fab fa-github"
 
-# TODO: add your LinkedIn profile URL, then uncomment.
-# - type: linkedin
-#   icon: 'fab fa-linkedin'
-#   url:  'https://www.linkedin.com/in/<your-linkedin-handle>'
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/balazsvizi/"
 
 - type: rss
   icon: "fas fa-rss"

@@ -21,7 +21,8 @@ at the center of my work, and this blog is one more way to do that.
 
 ## Talks and community
 
-I speak at community meetups and conferences about Purview, AI-ready data security and Azure governance.
+I speak at community meetups and conferences about Microsoft Purview and data governance, AI-ready data security,
+Azure security and Azure governance. You can find my recordings and slides on the [Talks](/talks/) page.
 Demo code for my articles and talks is published on [GitHub](https://github.com/balagev).
 
 ## Disclaimer

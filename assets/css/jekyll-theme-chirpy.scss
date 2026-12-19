@@ -71,6 +71,10 @@ html:root:not([data-bs-theme]) {
     font-style: normal !important;
   }
 
+  .profile-wrapper {
+    margin-bottom: 1.25rem;
+  }
+
   #avatar {
     border-width: 3px;
     box-shadow: 0 4px 12px rgb(0 0 0 / 25%);

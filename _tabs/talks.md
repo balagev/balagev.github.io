@@ -46,9 +46,8 @@ who are new to the cloud, and at IT professionals building their Azure skills.
 
 **Szirtes** training center, Hungary · Microsoft Official Courses taught as a Microsoft Certified Trainer
 
-- Microsoft Azure Administrator (AZ-104)
-- Configure and Operate Microsoft Azure Virtual Desktop (AZ-140)
-- Designing and Implementing Microsoft DevOps Solutions (AZ-400)
+I teach the Microsoft **Azure (AZ)** and **Security, Compliance and Identity (SC)** course tracks,
+for example Azure Administrator (AZ-104), Azure Virtual Desktop (AZ-140) and DevOps Solutions (AZ-400).
 
 [Trainer page and upcoming dates](https://szirtes.com/tutor?lang=hu)
 

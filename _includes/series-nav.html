@@ -1,0 +1,21 @@
+{%- comment -%}
+  Series navigation box. Usage: {% include series-nav.html series="ai-ready-data-security" part=2 %}
+  Parts that are already published are linked; future parts show their planned date.
+{%- endcomment -%}
+{%- assign s = site.data.series[include.series] -%}
+<div class="series-nav" markdown="0">
+  <p class="series-nav-title"><i class="fas fa-layer-group"></i> {{ s.title }} &middot; Part {{ include.part }} of {{ s.parts | size }}</p>
+  <ol>
+  {%- for p in s.parts -%}
+    {%- assign post = site.posts | where: "url", p.url | first -%}
+    {%- if forloop.index == include.part -%}
+      <li class="current"><strong>{{ p.title }}</strong> (this article)</li>
+    {%- elsif post -%}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+    {%- else -%}
+      <li class="upcoming">{{ p.title }} <span>(coming {{ p.planned | date: "%B %-d, %Y" }})</span></li>
+    {%- endif -%}
+  {%- endfor -%}
+  </ol>
+  <p class="series-nav-demo">Demo kit for the series: <a href="{{ s.demo_repo }}">{{ s.demo_repo | remove: "https://" }}</a></p>
+</div>

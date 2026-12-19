@@ -1,0 +1,27 @@
+---
+# the default layout is 'page'
+icon: fas fa-info-circle
+order: 4
+---
+
+Hi, I'm **Balazs Vizi**, a Microsoft security and cloud governance specialist based in Austria.
+
+<!-- TODO: review this paragraph and adjust your role, company and background. -->
+I work at Specific-Group (SPG). Before that I worked at Microsoft. My focus is on helping organizations
+use Microsoft security technologies in practice, especially where data security, governance and AI adoption meet.
+
+## What I write about
+
+- **Microsoft Purview**: data security posture, information protection, DLP and insider risk in the AI era
+- **Microsoft Security Copilot**: turning security signals into investigations
+- **Azure Policy and cloud security**: governance and compliance at scale in Azure
+
+## Talks and community
+
+I speak at community meetups and conferences about Purview, AI-ready data security and Azure governance.
+Demo code for my articles and talks is published on [GitHub](https://github.com/balagev).
+
+## Disclaimer
+
+The views on this blog are my own and do not represent my employer. All scenarios use synthetic demo data.
+Product capabilities, names and licensing change often, so always check the current Microsoft documentation.

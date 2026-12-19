@@ -1,0 +1,13 @@
+#  The contact options shown in the sidebar.
+
+- type: github
+  icon: "fab fa-github"
+
+# TODO: add your LinkedIn profile URL, then uncomment.
+# - type: linkedin
+#   icon: 'fab fa-linkedin'
+#   url:  'https://www.linkedin.com/in/<your-linkedin-handle>'
+
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true

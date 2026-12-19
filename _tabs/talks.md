@@ -42,6 +42,16 @@ who are new to the cloud, and at IT professionals building their Azure skills.
 
 [Course page and dates](https://robotdreams.hu/course/128-felhoalapu-azure-rendszerek-tervezese)
 
+### Microsoft official courses (MCT)
+
+**Szirtes** training center, Hungary · Microsoft Official Courses taught as a Microsoft Certified Trainer
+
+- Microsoft Azure Administrator (AZ-104)
+- Configure and Operate Microsoft Azure Virtual Desktop (AZ-140)
+- Designing and Implementing Microsoft DevOps Solutions (AZ-400)
+
+[Trainer page and upcoming dates](https://szirtes.com/tutor?lang=hu)
+
 ---
 
 Would you like me to speak at your user group or conference? Reach out on [LinkedIn](https://www.linkedin.com/in/balazsvizi/).

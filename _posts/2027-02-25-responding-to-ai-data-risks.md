@@ -104,6 +104,10 @@ The action does not always need to be "block."
 Sometimes "warn" with a business justification is better. For highly confidential or regulated data, blocking is the right control.
 Start in simulation mode, check the results in activity explorer, and then tighten.
 
+Know the limits, too. For Microsoft 365 Copilot and Copilot Chat, DLP checks the text typed into the prompt,
+but it can't scan the content of files that users upload directly into a prompt.
+Julian Kusenberg explains why this matters in [The Copilot DLP Blind Spot: Prompt Uploads](https://kusenberg.net/the-copilot-dlp-blind-spot-prompt-uploads).
+
 **Policy design should reflect business risk, not only technical capability.**
 
 ## Step 5: browser and network protection
@@ -179,6 +183,7 @@ a repeatable blueprint for moving from ad-hoc AI usage to governed, monitored an
 - [Learn about Network Data Security](https://learn.microsoft.com/purview/dlp-network-data-security-learn)
 - [Block sensitive data going to AI apps (deployment model)](https://learn.microsoft.com/purview/deploymentmodels/depmod-data-leak-shadow-ai-step3)
 - [Use Purview to manage data security and compliance for other AI apps](https://learn.microsoft.com/purview/ai-other-apps)
+- From the community: [The Copilot DLP Blind Spot: Prompt Uploads](https://kusenberg.net/the-copilot-dlp-blind-spot-prompt-uploads) by Julian Kusenberg (Microsoft MVP)
 
 > The scenario in this series is fictionalized and uses only synthetic demo data. Product capabilities, names and
 > availability vary by tenant, license, preview status and configuration. Checked against Microsoft documentation in December 2026.

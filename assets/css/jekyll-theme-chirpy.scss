@@ -19,8 +19,8 @@
    Custom style: Microsoft / Fluent-inspired blue and white
    ------------------------------------------------------------------ */
 
-:root,
-[data-bs-theme='light'] {
+html:root[data-bs-theme='light'],
+html:root:not([data-bs-theme]) {
   --ms-blue: #0078d4;
   --ms-blue-dark: #005a9e;
   --ms-blue-darker: #004578;

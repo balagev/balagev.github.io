@@ -31,6 +31,10 @@ Talks, recordings and slides from community events. Newest first.
 - **Azure Networks: hub-spoke vs. Virtual WAN, ExpressRoute vs. VPN, Virtual Network Manager, DNS Private Resolver**, December 2022:
   [Event post](https://gudszent.hu/posts/Speaking-Azure-Networks/)
 
+**Microsoft events, Budapest**
+
+- **Microsoft Tech Summit**, Groupama Aréna, April 2019: Microsoft Defender and Azure Sentinel
+
 ## Training
 
 ### Microsoft Azure kezdőknek (Microsoft Azure for beginners)

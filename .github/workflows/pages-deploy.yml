@@ -12,6 +12,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Daily rebuild so that posts with a future date are published automatically on their date
+  schedule:
+    - cron: "15 6 * * *"
+
 permissions:
   contents: read
   pages: write

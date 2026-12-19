@@ -1,0 +1,21 @@
+title: "AI-Ready Data Security: Purview meets Security Copilot"
+demo_repo: https://github.com/balagev/purview-ai-sandbox-demo
+parts:
+  - title: "The New Threat Model of the AI Era"
+    url: /posts/the-new-threat-model-of-the-ai-era/
+    planned: 2026-12-19
+  - title: "The AI Sandbox Breach"
+    url: /posts/the-ai-sandbox-breach/
+    planned: 2027-01-14
+  - title: "Finding the Problem"
+    url: /posts/finding-the-problem/
+    planned: 2027-01-28
+  - title: "From Signals to Storyline"
+    url: /posts/from-signals-to-storyline/
+    planned: 2027-02-11
+  - title: "Responding to AI Data Risks"
+    url: /posts/responding-to-ai-data-risks/
+    planned: 2027-02-25
+  - title: "Building an AI-Ready Data Security Architecture"
+    url: /posts/building-an-ai-ready-data-security-architecture/
+    planned: 2027-03-11

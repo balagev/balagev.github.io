@@ -11,15 +11,7 @@ image:
   alt: "AI-Ready Data Security: Purview meets Security Copilot, Part 1"
 ---
 
-> **AI-Ready Data Security: Purview meets Security Copilot.** This is **Part 1** of a six-part series.
->
-> 1. **The New Threat Model of the AI Era** (this article)
-> 2. The AI Sandbox Breach: how a developer playground became an AI data risk (coming soon)
-> 3. Finding the Problem: how Data Security Posture Management discovers AI-era data risks (coming soon)
-> 4. From Signals to Storyline: investigating AI data risk with Security Copilot (coming soon)
-> 5. Responding to AI Data Risks: DLP, browser protection and AI guardrails (coming soon)
-> 6. Building an AI-Ready Data Security Architecture (coming soon)
-{: .prompt-info }
+{% include series-nav.html series="ai-ready-data-security" part=1 %}
 
 Generative AI did not simply add another productivity tool to the enterprise. It changed how data moves.
 

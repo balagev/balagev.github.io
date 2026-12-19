@@ -37,8 +37,6 @@ I have been a Microsoft Certified Trainer since 2017. The certifications most re
 - **Microsoft Certified: Azure Solutions Architect Expert**
 - **Microsoft Certified: Information Security Administrator Associate** (Microsoft Purview)
 - **Microsoft Certified: Cloud and AI Security Engineer Associate**
-- **Microsoft Applied Skills** in Microsoft Purview: information protection and DLP, protecting Microsoft 365 Copilot,
-  retention and eDiscovery
 
 The full, verifiable list is on my
 [Microsoft Learn transcript](https://learn.microsoft.com/en-us/users/balagev/transcript/71exkh5nnjwzx0z?tab=credentials-tab).

@@ -11,7 +11,8 @@ I work at Specific-Group (SPG). Before that I worked at Microsoft. My focus is o
 use Microsoft security technologies in practice, especially where data security, governance and AI adoption meet.
 
 I have been a Microsoft Certified Trainer (MCT) for 10 years. Teaching and sharing knowledge have always been
-at the center of my work, and this blog is one more way to do that.
+at the center of my work, and this blog is one more way to do that. I also teach a Hungarian-language Azure course,
+see [Talks](/talks/#training).
 
 ## What I write about
 

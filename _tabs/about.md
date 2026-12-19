@@ -43,6 +43,18 @@ The full, verifiable list is on my
 
 <div style="clear:both"></div>
 
+## Community recognition
+
+- [Evangelist](https://www.credly.com/badges/f0f15621-8203-4289-8306-641067809468) and [Collaborator](https://www.credly.com/badges/73a185c4-2052-4f17-a706-c57cce1b0ab9)
+  badges for the Microsoft Cloud Adoption Framework for Azure (2021)
+- [Azure Architecture Center Contributor](https://www.credly.com/badges/d9ab82c7-ff7c-4916-ac6c-4cb2d212374f) (2021)
+- Microsoft OpenHack coach: [Containers](https://www.credly.com/badges/534ad502-bddf-4c84-bece-c9d208fc922c) (2020) and
+  [Migrating Microsoft Workloads to Azure](https://www.credly.com/badges/b8050436-c7db-4def-a38d-4ffd1272fcd6) (2021)
+- Microsoft Purview: [Data Security with Purview](https://www.credly.com/badges/8cd491ee-a61f-4679-95af-3da0e175244e) and
+  [Data governance with Microsoft Purview](https://www.credly.com/badges/aef361e0-a737-493d-9594-404b72a56688), Proficient (2026)
+
+All badges are on my [Credly profile](https://www.credly.com/users/balazs-vizi/badges).
+
 ## Disclaimer
 
 The views on this blog are my own and do not represent my employer. All scenarios use synthetic demo data.

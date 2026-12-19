@@ -1,0 +1,132 @@
+---
+---
+
+/* Font stack: Segoe UI on Windows (Microsoft look), system fonts elsewhere. No web fonts are downloaded. */
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}',
+  $font-family-base: ('Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif),
+  $font-family-heading: ('Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif)
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* ------------------------------------------------------------------
+   Custom style: Microsoft / Fluent-inspired blue and white
+   ------------------------------------------------------------------ */
+
+:root,
+[data-bs-theme='light'] {
+  --ms-blue: #0078d4;
+  --ms-blue-dark: #005a9e;
+  --ms-blue-darker: #004578;
+  --ms-blue-light: #deecf9;
+  --ms-neutral-bg: #faf9f8;
+
+  --main-bg: #ffffff;
+  --text-color: #323130;
+  --heading-color: #201f1e;
+  --link-color: var(--ms-blue);
+  --link-underline-color: #c7e0f4;
+  --blockquote-border-color: var(--ms-blue);
+  --toc-highlight: var(--ms-blue);
+  --btn-share-hover-color: var(--ms-blue);
+  --checkbox-checked-color: var(--ms-blue);
+
+  /* Sidebar: Microsoft blue gradient with white text */
+  --sidebar-bg: linear-gradient(180deg, var(--ms-blue) 0%, var(--ms-blue-darker) 100%);
+  --sidebar-border-color: transparent;
+  --sidebar-muted-color: rgb(255 255 255 / 82%);
+  --sidebar-active-color: #ffffff;
+  --sidebar-hover-bg: rgb(255 255 255 / 14%);
+  --sidebar-btn-bg: rgb(255 255 255 / 12%);
+  --sidebar-btn-color: #ffffff;
+  --site-title-color: #ffffff;
+  --site-subtitle-color: rgb(255 255 255 / 85%);
+  --avatar-border-color: #ffffff;
+
+  /* Topbar and cards */
+  --topbar-bg: rgb(255 255 255 / 85%);
+  --card-bg: #ffffff;
+  --card-shadow: 0 1.6px 3.6px rgb(0 0 0 / 13%), 0 0.3px 0.9px rgb(0 0 0 / 11%);
+  --prompt-info-bg: var(--ms-blue-light);
+  --prompt-info-icon-color: var(--ms-blue);
+  --tb-odd-bg: var(--ms-neutral-bg);
+}
+
+/* Sidebar */
+#sidebar {
+  background: var(--sidebar-bg);
+
+  .site-title {
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  .site-subtitle {
+    font-style: normal !important;
+  }
+
+  #avatar {
+    border-width: 3px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  }
+
+  .nav-item.active .nav-link {
+    background: rgb(255 255 255 / 18%);
+    border-left: 3px solid #ffffff;
+  }
+
+  .sidebar-bottom .mode-toggle,
+  .sidebar-bottom a {
+    color: #ffffff;
+  }
+}
+
+/* Headings and links */
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+}
+
+.content a:not(.img-link):hover {
+  color: var(--ms-blue-dark);
+}
+
+/* Home page: post cards with a blue accent on hover */
+#post-list .card-wrapper .card {
+  border: 1px solid #edebe9;
+  border-radius: 4px;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+#post-list .card-wrapper:hover .card {
+  border-color: var(--ms-blue);
+  box-shadow: 0 6.4px 14.4px rgb(0 0 0 / 13%), 0 1.2px 3.6px rgb(0 0 0 / 11%);
+}
+
+#post-list .card-wrapper:hover .card-title {
+  color: var(--ms-blue);
+}
+
+/* Page title accent */
+.content h1:first-child,
+#core-wrapper > h1 {
+  border-bottom: 3px solid var(--ms-blue);
+  padding-bottom: 0.4rem;
+  display: inline-block;
+}
+
+/* Tags and categories in Microsoft blue */
+.post-tag:hover,
+.tag:hover {
+  background: var(--ms-blue) !important;
+  border-color: var(--ms-blue) !important;
+  color: #ffffff !important;
+}

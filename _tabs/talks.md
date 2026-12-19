@@ -19,6 +19,18 @@ Talks, recordings and slides from community events. Newest first.
   [Write-up](/posts/demystification-of-azure-policy/) ·
   [Slides (PDF)](/assets/slides/2025-09-demystify-azure-policy.pdf)
 
+## Earlier talks
+
+**SMP MeetUP series: Azure** (Hungarian-language meetups, co-presented with [Ottó Gudszent](https://gudszent.hu/))
+
+- **Azure Remote Work: Azure Virtual Desktop and Windows 365**, March 2023:
+  [Event post](https://gudszent.hu/posts/Speaking-Azure-Remote-Work/) ·
+  [Meetup page](https://www.meetup.com/smpmeetupsorozatazure/events/291907015/)
+- **Azure Hybrid Cloud: Azure Arc, Azure Stack HCI and Arc-enabled data services**, January 2023:
+  [Event post](https://gudszent.hu/posts/Speaking-Azure-Hybrid-Cloud/)
+- **Azure Networks: hub-spoke vs. Virtual WAN, ExpressRoute vs. VPN, Virtual Network Manager, DNS Private Resolver**, December 2022:
+  [Event post](https://gudszent.hu/posts/Speaking-Azure-Networks/)
+
 ## Training
 
 ### Microsoft Azure kezdőknek (Microsoft Azure for beginners)

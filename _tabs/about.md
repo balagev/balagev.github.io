@@ -7,7 +7,8 @@ order: 5
 Hi, I'm **Balazs Vizi**, based in Austria. I have been working in IT for more than 25 years, mostly as an expert in
 Microsoft infrastructure, security and cloud governance.
 
-I work at Specific-Group (SPG). Before that I worked at Microsoft. My focus is on helping organizations
+I work at Specific-Group (SPG), which Orbit Cloud Solutions, where I was Lead Cloud Solution Architect,
+joined in December 2026. Before that I worked at Microsoft. My focus is on helping organizations
 use Microsoft security technologies in practice, especially where data security, governance and AI adoption meet.
 
 I have been a Microsoft Certified Trainer (MCT) for 10 years. Teaching and sharing knowledge have always been

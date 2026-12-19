@@ -34,6 +34,7 @@ Talks, recordings and slides from community events. Newest first.
 **Microsoft events, Budapest**
 
 - **Microsoft Tech Summit**, Groupama Aréna, April 2019: Microsoft Defender and Azure Sentinel
+- **Microsoft Future Decoded**, Groupama Aréna, around 2018: Windows Defender ATP
 
 ## Training
 

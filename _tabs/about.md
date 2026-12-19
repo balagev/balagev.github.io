@@ -4,11 +4,14 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-Hi, I'm **Balazs Vizi**, a Microsoft security and cloud governance specialist based in Austria.
+Hi, I'm **Balazs Vizi**, based in Austria. I have been working in IT for more than 25 years, mostly as an expert in
+Microsoft infrastructure, security and cloud governance.
 
-<!-- TODO: review this paragraph and adjust your role, company and background. -->
 I work at Specific-Group (SPG). Before that I worked at Microsoft. My focus is on helping organizations
 use Microsoft security technologies in practice, especially where data security, governance and AI adoption meet.
+
+I have been a Microsoft Certified Trainer (MCT) for 10 years. Teaching and sharing knowledge have always been
+at the center of my work, and this blog is one more way to do that.
 
 ## What I write about
 

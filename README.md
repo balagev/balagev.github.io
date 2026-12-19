@@ -1,6 +1,6 @@
-# blog.balagev.eu
+# balagev.eu
 
-Source of [blog.balagev.eu](https://blog.balagev.eu), the technical blog of **Balazs Vizi** about
+Source of [balagev.eu](https://balagev.eu), the technical blog of **Balazs Vizi** about
 Microsoft Purview, Security Copilot, Azure Policy and cloud security.
 
 The site is built with [Jekyll](https://jekyllrb.com/) and the [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
@@ -56,10 +56,12 @@ Then open <http://127.0.0.1:4000>.
 
 ## Custom domain
 
-The site uses the custom domain `blog.balagev.eu`:
+The site uses the custom domain `balagev.eu`:
 
-- DNS: a `CNAME` record `blog` → `balagev.github.io`
-- GitHub: **Settings → Pages → Custom domain** = `blog.balagev.eu`, with **Enforce HTTPS** turned on
+- DNS (apex): `A` records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+  and `AAAA` records 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
+- DNS: a `CNAME` record `www` → `balagev.github.io` (GitHub redirects www to the apex)
+- GitHub: **Settings → Pages → Custom domain** = `balagev.eu`, with **Enforce HTTPS** turned on
 
 ## License
 

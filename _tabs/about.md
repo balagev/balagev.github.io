@@ -27,6 +27,24 @@ I speak at community meetups and conferences about Microsoft Purview and data go
 Azure security and Azure governance. You can find my recordings and slides on the [Talks](/talks/) page.
 Demo code for my articles and talks is published on [GitHub](https://github.com/balagev).
 
+## Certifications
+
+<img src="/assets/img/mct-badge.webp" alt="Microsoft Certified Trainer badge" width="120" height="143" style="float:right; margin:0 0 1rem 1.5rem;">
+
+I have been a Microsoft Certified Trainer since 2017. The certifications most relevant to what I write about:
+
+- **Microsoft Certified: Cybersecurity Architect Expert**
+- **Microsoft Certified: Azure Solutions Architect Expert**
+- **Microsoft Certified: Information Security Administrator Associate** (Microsoft Purview)
+- **Microsoft Certified: Cloud and AI Security Engineer Associate**
+- **Microsoft Applied Skills** in Microsoft Purview: information protection and DLP, protecting Microsoft 365 Copilot,
+  retention and eDiscovery
+
+The full, verifiable list is on my
+[Microsoft Learn transcript](https://learn.microsoft.com/en-us/users/balagev/transcript/71exkh5nnjwzx0z?tab=credentials-tab).
+
+<div style="clear:both"></div>
+
 ## Disclaimer
 
 The views on this blog are my own and do not represent my employer. All scenarios use synthetic demo data.

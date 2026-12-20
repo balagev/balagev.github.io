@@ -122,7 +122,8 @@ CloudAppEvents
 | order by Timestamp asc
 ```
 
-The full queries are in the demo kit's [`kql`](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/kql) folder.
+The full queries are in the demo kit's [`kql`](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/kql) folder;
+query `07` works in Advanced hunting without Microsoft Sentinel.
 
 </details>
 

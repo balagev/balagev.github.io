@@ -65,6 +65,23 @@ Access should be limited to:
 
 This turns the workspace from an open collaboration site into a controlled experimentation environment.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-02-site-members-after.webp" alt="AI Playground site permissions after remediation, with only the approved group" caption="After remediation: only the approved developer group has access" %}
+
+<details markdown="1">
+<summary>PowerShell alternative</summary>
+
+The demo kit's remediation script removes the broad group, adds the approved group and turns off external sharing.
+Run it in WhatIf mode first:
+
+```powershell
+./scripts/06-Restrict-AIPlayground-Access.ps1 -TenantName "<tenant>" `
+  -SiteUrl "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" `
+  -ApprovedPrincipalLoginName "ai-developers@<tenant>.onmicrosoft.com" `
+  -BroadPrincipalsToRemove "ai-demo-all-users@<tenant>.onmicrosoft.com" -WhatIfMode
+```
+
+</details>
+
 ## Step 2: classify and label
 
 Next, the organization needs to understand and label the data. Sensitivity labels are not just visual markings.
@@ -104,6 +121,26 @@ The action does not always need to be "block."
 Sometimes "warn" with a business justification is better. For highly confidential or regulated data, blocking is the right control.
 Start in simulation mode, check the results in activity explorer, and then tighten.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-04-dlp-policy-edge-ai.webp" alt="DLP policy for unmanaged AI apps in Edge for Business, in simulation mode" caption="A DLP policy for all unmanaged AI apps in Edge for Business, running in simulation mode first" %}
+
+<details markdown="1">
+<summary>PowerShell alternative: credentials in AI workspaces</summary>
+
+The Edge for Business and browser settings are configured in the portal. The SharePoint part of the guardrail, files with
+credentials in the AI workspace, can be created with Security & Compliance PowerShell:
+
+```powershell
+Connect-IPPSSession -UserPrincipalName "admin@<tenant>.onmicrosoft.com"
+
+New-DlpCompliancePolicy -Name "DEMO - Credentials in AI workspaces" `
+  -SharePointLocation "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" -Mode TestWithoutNotifications
+
+New-DlpComplianceRule -Name "DEMO - Block access to files with credentials" -Policy "DEMO - Credentials in AI workspaces" `
+  -ContentContainsSensitiveInformation @{ Name = "General Password"; minCount = "1" } -BlockAccess $true
+```
+
+</details>
+
 Know the limits, too. For Microsoft 365 Copilot and Copilot Chat, DLP checks the text typed into the prompt,
 but it can't scan the content of files that users upload directly into a prompt.
 Julian Kusenberg explains why this matters in [The Copilot DLP Blind Spot: Prompt Uploads](https://kusenberg.net/the-copilot-dlp-blind-spot-prompt-uploads).
@@ -123,6 +160,13 @@ With **Adaptive Protection**, these controls can also react to user risk: for ex
 
 This addresses one of the most common Shadow AI patterns:
 *a user opens an external AI chatbot in the browser and pastes internal content into it.*
+
+One detail matters for the policy design: when text is pasted into a browser, DLP evaluates the **text** against sensitive information types,
+not the sensitivity label of the file it was copied from. In the demo, a custom sensitive information type for the project code names does that job.
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-05-edge-paste-blocked.webp" alt="Microsoft Edge for Business blocks a prompt with sensitive text to ChatGPT" caption="Edge for Business blocks the prompt before it leaves the browser" %}
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-07-activity-explorer-event.webp" alt="Activity explorer event for the blocked prompt" caption="The blocked event in activity explorer, with the user, the app and the matched sensitive information type" %}
 
 ## Step 6: user coaching
 
@@ -164,9 +208,9 @@ This turns a near-miss into a maturity improvement.
 
 The message is simple: **detection is useful, investigation is better, enforcement closes the loop.**
 
-> The demo kit contains a [DLP policy design for AI apps](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/policies),
-> a demo label taxonomy, and a remediation script that restricts access to the AI Playground in WhatIf mode first.
-{: .prompt-tip }
+> **Step by step:** the full click-by-click walkthrough for this part, with screenshots and PowerShell alternatives, is in the demo kit:
+> [Part 5 walkthrough](https://github.com/balagev/purview-ai-sandbox-demo/blob/main/docs/walkthrough/part-5-respond.md). The demo kit also contains a [DLP policy design for AI apps](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/policies) and a demo label taxonomy.
+{: .prompt-info }
 
 ## Why this matters
 

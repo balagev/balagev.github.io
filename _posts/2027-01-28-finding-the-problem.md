@@ -65,6 +65,8 @@ Instead of starting from a list of features, it starts from **data security obje
 preventing exfiltration to risky destinations, discovering sensitive data, and preventing data exposure in Copilot interactions.
 Each objective groups the relevant Purview solutions and suggests prioritized actions.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-01-dspm-posture-objectives.webp" alt="Data Security Posture Management objectives in the Microsoft Purview portal" caption="DSPM starts from data security objectives, such as preventing oversharing of sensitive data" %}
+
 For the AI Playground, four signals matter most.
 
 ## Signal 1: sensitive data hotspots
@@ -91,6 +93,25 @@ internal prototypes or documents used for grounding.
 DSPM **data risk assessments** are built for exactly this: they identify overshared SharePoint sites and the sensitive items in them,
 and help you fix the sharing before Copilot or an agent can retrieve that content.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-03-dra-results-site.webp" alt="Data risk assessment results for the AI Playground site" caption="A custom data risk assessment for the AI Playground: sensitive items and how the site is shared" %}
+
+<details markdown="1">
+<summary>PowerShell alternative: who can access the site, and who accessed it</summary>
+
+```powershell
+# Members of the site's Members group (PnP PowerShell)
+Connect-PnPOnline -Url "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" -Interactive -ClientId $env:ENTRAID_APP_ID
+$members = (Get-PnPWeb -Includes AssociatedMemberGroup).AssociatedMemberGroup
+Get-PnPGroupMember -Group $members.Title | Select-Object Title, LoginName
+
+# File activity in the site in the last 14 days (Exchange Online PowerShell, audit log)
+Connect-ExchangeOnline
+Search-UnifiedAuditLog -StartDate (Get-Date).AddDays(-14) -EndDate (Get-Date) -RecordType SharePointFileOperation -ResultSize 5000 |
+  Where-Object { $_.AuditData -like "*AI-Playground-Demo*" } | Select-Object CreationDate, UserIds, Operations
+```
+
+</details>
+
 Oversharing is especially dangerous with AI, because AI amplifies access mistakes.
 If a user or agent can reach overshared content, that content becomes available for summarization, retrieval, grounding and automation.
 
@@ -113,6 +134,8 @@ and for endpoint DLP you also need to enable advanced classification.
 In the AI Sandbox Breach, a configuration file with an API key is saved into the AI Playground.
 The developer sees a reusable sample. The security team sees a credential exposure risk.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The configuration file matches a credential sensitive information type" %}
+
 This is not only an AI problem, but AI accelerates it: more experiments, more integrations, more quick prototypes.
 
 ## Signal 4: AI-related data exposure
@@ -127,6 +150,10 @@ A folder named `RAG-Datasets` or `FineTune` changes how the same data should be 
 DSPM adds the AI context: the **AI activities** view in activity explorer shows when users visit generative AI sites,
 whether prompts contained sensitive information, and when a DLP rule matched. **AI observability** lists the AI agents in use,
 how many have sensitive interactions, and which policies govern them.
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-05-activity-explorer-ai.webp" alt="AI activities tab in activity explorer showing a paste attempt to an AI site" caption="Activity explorer, AI activities: the paste attempt and the DLP rule match" %}
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-06-ai-observability.webp" alt="AI observability page in DSPM" caption="AI observability: the agents in use and their sensitive interactions" %}
 
 ## From discovery to prioritization
 
@@ -152,9 +179,9 @@ That intersection is where the real risk lives, and where the investigation shou
 
 The goal is to help the audience see the shift: *"This is not just a SharePoint site. This is an AI data risk hotspot."*
 
-> The synthetic files used for this demo, including the fake API key, are in the
-> [demo kit](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/sample-data/generated).
-{: .prompt-tip }
+> **Step by step:** the full click-by-click walkthrough for this part, with screenshots and PowerShell alternatives, is in the demo kit:
+> [Part 3 walkthrough](https://github.com/balagev/purview-ai-sandbox-demo/blob/main/docs/walkthrough/part-3-find-the-problem.md). The synthetic files, including the fake API key, are in the [demo kit](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/sample-data/generated).
+{: .prompt-info }
 
 ## Why this matters
 

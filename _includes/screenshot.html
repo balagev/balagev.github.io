@@ -1,0 +1,13 @@
+{%- comment -%}
+  Screenshot placeholder for posts.
+  Usage: include screenshot.html with src="/assets/img/posts/<folder>/<file>.webp", alt="..." and caption="..."
+  The image is rendered only when the file exists in the site, so a post can be
+  published before every screenshot has been added (nothing is shown until then).
+{%- endcomment -%}
+{%- assign _shot = site.static_files | where: "path", include.src | first -%}
+{%- if _shot %}
+
+![{{ include.alt }}]({{ include.src }}){: .shadow }
+{% if include.caption %}_{{ include.caption }}_{% endif %}
+
+{% endif -%}

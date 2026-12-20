@@ -63,6 +63,8 @@ Security Copilot helps analysts reason across security signals in natural langua
 It is available as a standalone portal and **embedded in the Purview portal**, next to the DLP and Insider Risk alerts.
 For organizations with Microsoft 365 E5 or E7, it is now included in the license with a monthly compute allowance.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-02-dlp-alert-copilot-summary.webp" alt="Security Copilot summary embedded in a DLP alert in the Purview portal" caption="Security Copilot embedded in the Purview DLP alert pane" %}
+
 In our scenario, the analyst might start with:
 
 > "Summarize the main data security risks related to the AI Playground site in the last 14 days."
@@ -79,6 +81,10 @@ And finally:
 
 > "Assess whether this looks like malicious exfiltration or unmanaged AI experimentation."
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-03-copilot-risk-summary.webp" alt="Security Copilot risk summary for the AI Playground site" caption="The first answer: a risk summary for the AI Playground" %}
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-04-copilot-timeline.webp" alt="Security Copilot timeline of user activity and DLP events" caption="The reconstructed timeline of file access and DLP events" %}
+
 The value is not that Copilot replaces the analyst.
 The value is that it helps the analyst ask better questions and connect signals faster.
 
@@ -89,11 +95,36 @@ They review incoming alerts, look at the sensitive content, the exfiltration ris
 and sort the alerts into *Needs attention* and *Less urgent*, with an explanation of their reasoning.
 
 In the AI Sandbox Breach, this helps with the noise around the incident: alerts that involve confidential, labeled content
-rise to the top, while lower-value alerts from other policies drop down the list. Check which alert sources the agent supports in your tenant:
+rise to the top, while lower-value alerts from other policies drop down the list.
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-06-triage-agent-queue.webp" alt="DLP alert queue sorted by the Security Copilot triage agent" caption="The DLP Triage Agent sorts the queue into Needs attention and Less urgent" %}
+
+ Check which alert sources the agent supports in your tenant:
 it covers locations such as Exchange, SharePoint, OneDrive, Teams and devices, and some rule conditions are only partly triaged.
 
 DLP alerts also flow into the **Microsoft Defender portal**, where related alerts are grouped into incidents.
 If insider risk data sharing is turned on, the user's insider risk severity appears there too.
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident grouping the demo DLP alerts" caption="The Defender portal groups the related DLP alerts into one incident" %}
+
+<details markdown="1">
+<summary>KQL alternative: Advanced hunting</summary>
+
+The same timeline is available in Defender Advanced hunting (Investigation & response → Hunting → Advanced hunting).
+A shortened version of the demo kit query:
+
+```kusto
+let AIDomains = dynamic(["chatgpt.com", "chat.openai.com", "gemini.google.com", "chat.deepseek.com", "copilot.microsoft.com"]);
+CloudAppEvents
+| where Timestamp > ago(14d)
+| where ActionType has_any ("Dlp", "Paste", "Upload") or tostring(RawEventData) has_any (AIDomains)
+| project Timestamp, AccountDisplayName, ActionType, Application, ObjectName
+| order by Timestamp asc
+```
+
+The full queries are in the demo kit's [`kql`](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/kql) folder.
+
+</details>
 
 ## Turning alerts into a timeline
 
@@ -160,9 +191,9 @@ Especially in AI-related cases, telling malicious behavior from unmanaged innova
 
 The key moment is not the prompt itself. It is the shift from scattered signals to a coherent storyline.
 
-> The full prompt script for this demo, plus KQL queries for the same investigation, is in the
-> [demo kit](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/copilot-prompts).
-{: .prompt-tip }
+> **Step by step:** the full click-by-click walkthrough for this part, with screenshots and PowerShell alternatives, is in the demo kit:
+> [Part 4 walkthrough](https://github.com/balagev/purview-ai-sandbox-demo/blob/main/docs/walkthrough/part-4-investigate.md). The full prompt script is in the [demo kit](https://github.com/balagev/purview-ai-sandbox-demo/tree/main/copilot-prompts).
+{: .prompt-info }
 
 ## Why this matters
 

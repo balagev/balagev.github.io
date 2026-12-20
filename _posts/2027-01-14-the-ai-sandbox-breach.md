@@ -199,6 +199,9 @@ called *AI Playground Demo*, upload the synthetic files from the demo kit, and a
 The [demo kit](https://github.com/balagev/purview-ai-sandbox-demo) contains the files, including the fake API key, and the Bicep
 template for the Azure side.
 
+Expect small differences in your tenant. Microsoft keeps updating the built-in sensitive information types, so the classification
+results (which types match, with what confidence) can differ from what I show here. Check them before you build DLP rules on them.
+
 <details markdown="1">
 <summary>PowerShell alternative</summary>
 

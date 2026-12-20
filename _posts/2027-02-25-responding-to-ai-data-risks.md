@@ -77,7 +77,7 @@ Run it in WhatIf mode first:
 ./scripts/06-Restrict-AIPlayground-Access.ps1 -TenantName "<tenant>" `
   -SiteUrl "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" `
   -ApprovedPrincipalLoginName "ai-developers@<tenant>.onmicrosoft.com" `
-  -BroadPrincipalsToRemove "ai-demo-all-users@<tenant>.onmicrosoft.com" -WhatIfMode
+  -RemoveEveryoneExceptExternalUsers -WhatIfMode
 ```
 
 </details>
@@ -136,7 +136,7 @@ New-DlpCompliancePolicy -Name "DEMO - Credentials in AI workspaces" `
   -SharePointLocation "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" -Mode TestWithoutNotifications
 
 New-DlpComplianceRule -Name "DEMO - Block access to files with credentials" -Policy "DEMO - Credentials in AI workspaces" `
-  -ContentContainsSensitiveInformation @{ Name = "General Password"; minCount = "1" } -BlockAccess $true
+  -ContentContainsSensitiveInformation @{ Name = "SQL Server Connection String"; minCount = "1" } -BlockAccess $true
 ```
 
 </details>
@@ -162,7 +162,8 @@ This addresses one of the most common Shadow AI patterns:
 *a user opens an external AI chatbot in the browser and pastes internal content into it.*
 
 One detail matters for the policy design: when text is pasted into a browser, DLP evaluates the **text** against sensitive information types,
-not the sensitivity label of the file it was copied from. In the demo, a custom sensitive information type for the project code names does that job.
+not the sensitivity label of the file it was copied from. In the demo, the built-in Credit Card Number and IBAN types do that job,
+and labels protect the file uploads.
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-05-edge-paste-blocked.webp" alt="Microsoft Edge for Business blocks a prompt with sensitive text to ChatGPT" caption="Edge for Business blocks the prompt before it leaves the browser" %}
 

@@ -77,7 +77,7 @@ Nobody notices at first. There is no dramatic breach moment. There is only accum
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-03-sharepoint-site-library.webp" alt="The AI Playground document library with HR, Finance, Strategy, RAG-Datasets, FineTune and Config folders" caption="The AI Playground in the demo tenant: synthetic HR, finance and strategy files next to RAG and fine-tuning datasets" %}
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-05-site-members-broad-group.webp" alt="Site permissions of the AI Playground with a broad group in the Members group" caption="Site permissions: a broad group in the Members group gives the whole company access" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-05-site-members-broad-group.webp" alt="Site permissions of the AI Playground with Everyone except external users in the Members group" caption="Site permissions: Everyone except external users in the Members group gives the whole company access" %}
 
 ## Week 4: Shadow AI enters the picture
 
@@ -105,18 +105,17 @@ Again, no one is malicious. But the risk is real.
 
 ## The paste event
 
-One evening, Peter copies a section from an internal strategy document and tries to paste it into an external
-generative AI chatbot, to rewrite it in a more professional tone.
+One evening, Peter copies the supplier payment details from a finance document in the AI Playground and tries to paste them
+into an external generative AI chatbot, to turn them into a clean table for his prototype.
 
 This is the first visible event.
 
-Because the copied text contains confidential project code names that the organization detects with a custom sensitive information type,
-a Purview DLP policy enforced in the browser blocks or warns on the action.
+Because the copied text contains payment card and bank account numbers, a Purview DLP policy enforced in the browser blocks or warns on the action.
 The user sees a message similar to: *"Your organization doesn't allow sharing this type of sensitive information with this AI app."*
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-09-edge-paste-blocked.webp" alt="Microsoft Edge for Business blocks pasting sensitive text into an AI chatbot" caption="Microsoft Edge for Business stops the paste before the text leaves the browser" %}
 
-Peter is confused. He does not think he is exfiltrating data. He thinks he is improving a document.
+Peter is confused. He does not think he is exfiltrating data. He thinks he is building a better prototype.
 
 That is the core challenge of AI-era data security:
 **the user intent may be productivity, while the security outcome may still be data exposure.**
@@ -196,7 +195,7 @@ The goal is not to punish the team. The goal is to turn unmanaged innovation int
 ## Rebuild it in your lab
 
 You can build the AI Playground in a test tenant in about an hour. In the SharePoint admin center, create a team site
-called *AI Playground Demo*, upload the synthetic files from the demo kit, and add a broad demo group to the site's Members group.
+called *AI Playground Demo*, upload the synthetic files from the demo kit, and add *Everyone except external users* to the site's Members group.
 The [demo kit](https://github.com/balagev/purview-ai-sandbox-demo) contains the files, including the fake API key, and the Bicep
 template for the Azure side.
 
@@ -212,7 +211,7 @@ $env:ENTRAID_APP_ID = "<client-id>"
 
 # Test tenant only: creates the intentional oversharing
 ./scripts/03-Configure-Oversharing-Demo.ps1 -SiteUrl "https://<tenant>.sharepoint.com/sites/AI-Playground-Demo" `
-  -BroadPrincipalLoginName "ai-demo-all-users@<tenant>.onmicrosoft.com" -IUnderstandThisCreatesIntentionalOversharing
+  -UseEveryoneExceptExternalUsers -IUnderstandThisCreatesIntentionalOversharing
 ```
 
 </details>

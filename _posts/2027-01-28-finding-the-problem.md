@@ -134,7 +134,7 @@ and for endpoint DLP you also need to enable advanced classification.
 In the AI Sandbox Breach, a configuration file with an API key is saved into the AI Playground.
 The developer sees a reusable sample. The security team sees a credential exposure risk.
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The configuration file matches a credential sensitive information type" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The configuration file matches the SQL Server Connection String credential type" %}
 
 This is not only an AI problem, but AI accelerates it: more experiments, more integrations, more quick prototypes.
 

@@ -82,6 +82,8 @@ Key capabilities:
 AI systems are not only applications. They are access paths. If identity is weak, AI access is weak.
 Giving every agent its own identity is what makes it possible to apply policy to it and to recognize it in audit logs.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-6/p6-01-entra-agent-identities.webp" alt="Agent identities in the Microsoft Entra admin center" caption="Microsoft Entra Agent ID: every agent gets its own identity, sponsor and owner" %}
+
 ### 3. AI control plane
 
 The AI plane answers: which AI tools are approved, which are unmanaged, which agents exist, which data can be used
@@ -182,7 +184,8 @@ This creates the foundation. From there, the organization can mature toward agen
 approved RAG datasets, and closed-loop security operations.
 
 > The [demo kit](https://github.com/balagev/purview-ai-sandbox-demo) for this series includes architecture notes,
-> the full demo runbook and everything needed to rebuild the AI Sandbox Breach in a test tenant.
+> the full demo runbook and a [step-by-step walkthrough](https://github.com/balagev/purview-ai-sandbox-demo/blob/main/docs/walkthrough/README.md) for every part, with screenshots and
+> PowerShell alternatives, so you can rebuild the AI Sandbox Breach in a test tenant.
 {: .prompt-tip }
 
 ## Final takeaway

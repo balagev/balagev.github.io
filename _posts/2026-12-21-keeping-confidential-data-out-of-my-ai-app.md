@@ -42,7 +42,8 @@ example, is only ever detected at medium confidence, so a rule that demands 85 o
 - Purview licensing, plus pay-as-you-go billing where the Entra app scenario requires it
 - A role that can manage Purview DLP policies and rules
 - The ExchangeOnlineManagement PowerShell module
-- An Entra ID app registration for the app, with the `Content.Process.User` Microsoft Graph permission
+- An Entra ID app registration for the app, with the `ProtectionScopes.Compute.User` and `Content.Process.User`
+  Microsoft Graph permissions (both need admin consent)
 - Users who sign in with a work or school account from the same tenant (more on this below)
 
 ## Building the policy in PowerShell
@@ -134,6 +135,7 @@ It didn't work for me on the first attempt. These are the points worth checking 
 - [Creating an App ID-scoped Purview DLP policy and rule with PowerShell](https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with-powershell/4584058) (Microsoft Tech Community)
 - [New-DlpComplianceRule, Example 4](https://learn.microsoft.com/powershell/module/exchangepowershell/new-dlpcompliancerule) (Microsoft Learn)
 - [Use Microsoft Purview APIs to leverage your policies in your apps](https://learn.microsoft.com/purview/developer/use-the-api) (Microsoft Learn)
+- [Compute protection scopes API reference](https://learn.microsoft.com/graph/api/userprotectionscopecontainer-compute) (Microsoft Learn)
 - [processContent API reference](https://learn.microsoft.com/graph/api/userdatasecurityandgovernance-processcontent) (Microsoft Learn)
 - [Austria identity card SIT definition](https://learn.microsoft.com/purview/sit-defn-austria-identity-card) (Microsoft Learn)
 

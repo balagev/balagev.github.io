@@ -114,6 +114,11 @@ The policy only decides. Enforcement happens in the app's own code, on every pro
 The last step is the one that matters most. Purview has no way into your request pipeline: if the app ignores the
 verdict, nothing is blocked.
 
+The same calls also leave a trail you can check. With the DSPM for AI policy *Capture interactions for enterprise AI apps*
+turned on, the prompts the app submits appear in **DSPM** → **Activity explorer** under the *Enterprise AI apps* category,
+together with the sensitive information types Purview found in them. It's the quickest way to confirm that the app
+really sends every prompt, not only the ones you tested.
+
 ## If it doesn't work the first time
 
 It didn't work for me on the first attempt. These are the points worth checking before you start debugging the code:
@@ -136,6 +141,7 @@ It didn't work for me on the first attempt. These are the points worth checking 
 - [New-DlpComplianceRule, Example 4](https://learn.microsoft.com/powershell/module/exchangepowershell/new-dlpcompliancerule) (Microsoft Learn)
 - [Use Microsoft Purview APIs to leverage your policies in your apps](https://learn.microsoft.com/purview/developer/use-the-api) (Microsoft Learn)
 - [Compute protection scopes API reference](https://learn.microsoft.com/graph/api/userprotectionscopecontainer-compute) (Microsoft Learn)
+- [Test your Purview API integration in DSPM for AI](https://learn.microsoft.com/purview/developer/testconfiguration) (Microsoft Learn)
 - [processContent API reference](https://learn.microsoft.com/graph/api/userdatasecurityandgovernance-processcontent) (Microsoft Learn)
 - [Austria identity card SIT definition](https://learn.microsoft.com/purview/sit-defn-austria-identity-card) (Microsoft Learn)
 

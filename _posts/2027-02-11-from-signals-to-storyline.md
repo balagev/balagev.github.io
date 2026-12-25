@@ -108,7 +108,7 @@ If insider risk data sharing is turned on, the user's insider risk severity appe
 One recent change can make this step look broken. Since October 2026, a built-in alert tuning rule in Defender XDR sets DLP signals as
 *behaviors* instead of alerts: they stay in the Purview portal and in Advanced hunting (`BehaviorInfo`), but no alert or incident appears in Defender.
 If you want DLP incidents in Defender, turn the rule off under **Settings** → **Microsoft Defender XDR** → **Alert tuning**.
-It applies only to new signals.
+The change can take an hour or more, and it applies only to new signals: in my tenant, a paste right after turning the rule off still became a behavior, and one about 90 minutes later became an incident.
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident grouping the demo DLP alerts" caption="The Defender portal groups the related DLP alerts into one incident" %}
 

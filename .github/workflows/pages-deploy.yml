@@ -12,9 +12,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-  # Daily rebuild so that posts with a future date are published automatically on their date
+  # Daily rebuild so that posts with a future date are published automatically on their date.
+  # 08:30 UTC runs after the 09:00 +0100 (08:00 UTC) publishing time of the scheduled posts.
   schedule:
-    - cron: "15 6 * * *"
+    - cron: "30 8 * * *"
 
 permissions:
   contents: read

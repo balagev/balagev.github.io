@@ -156,6 +156,9 @@ Many AI interactions happen in the browser, which makes browser-level protection
   such as ChatGPT, Gemini, DeepSeek and the consumer version of Microsoft Copilot, and blocks it before it leaves the browser.
 - **Network Data Security**: extends detection to non-Microsoft browsers, apps and APIs through SASE or SSE integrations.
 
+Test each AI app you care about. In my demo tenant, the Edge policy blocked ChatGPT prompts only from a signed-in session,
+and Gemini prompts weren't blocked at all, because Gemini sent them to an address the policy didn't inspect.
+
 With **Adaptive Protection**, these controls can also react to user risk: for example, block-with-override for users with an elevated insider risk level.
 
 This addresses one of the most common Shadow AI patterns:

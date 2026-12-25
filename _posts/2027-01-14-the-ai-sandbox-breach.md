@@ -202,6 +202,10 @@ template for the Azure side.
 Expect small differences in your tenant. Microsoft keeps updating the built-in sensitive information types, so the classification
 results (which types match, with what confidence) can differ from what I show here. Check them before you build DLP rules on them.
 
+Two details from my own test runs save a lot of time. Sign in to ChatGPT before you paste: a signed-out session sent the prompt in an
+encoded form that DLP didn't recognize, so it went through. And use ChatGPT for the demo: in my tenant, Gemini prompts went to an address
+the Edge policy didn't inspect, so they weren't blocked.
+
 <details markdown="1">
 <summary>PowerShell alternative</summary>
 

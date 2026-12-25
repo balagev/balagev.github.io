@@ -105,6 +105,11 @@ it covers locations such as Exchange, SharePoint, OneDrive, Teams and devices, a
 DLP alerts also flow into the **Microsoft Defender portal**, where related alerts are grouped into incidents.
 If insider risk data sharing is turned on, the user's insider risk severity appears there too.
 
+One recent change can make this step look broken. Since October 2026, a built-in alert tuning rule in Defender XDR sets DLP signals as
+*behaviors* instead of alerts: they stay in the Purview portal and in Advanced hunting (`BehaviorInfo`), but no alert or incident appears in Defender.
+If you want DLP incidents in Defender, turn the rule off under **Settings** → **Microsoft Defender XDR** → **Alert tuning**.
+It applies only to new signals.
+
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident grouping the demo DLP alerts" caption="The Defender portal groups the related DLP alerts into one incident" %}
 
 <details markdown="1">

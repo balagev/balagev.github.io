@@ -84,6 +84,10 @@ Giving every agent its own identity is what makes it possible to apply policy to
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-6/p6-01-entra-agent-identities.webp" alt="Agent identities in the Microsoft Entra admin center" caption="Microsoft Entra Agent ID: every agent gets its own identity, sponsor and owner" %}
 
+Don't expect the identity plane and the AI control plane to show the same list. In my demo tenant, Entra listed three agent identities,
+including the project identity that Microsoft Foundry creates for every project, and none of them appeared in Purview AI observability.
+Purview reads the Agent 365 registry, and an identity alone doesn't put an agent there. The inventory you trust has to come from both.
+
 ### 3. AI control plane
 
 The AI plane answers: which AI tools are approved, which are unmanaged, which agents exist, which data can be used

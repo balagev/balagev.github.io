@@ -134,7 +134,12 @@ and for endpoint DLP you also need to enable advanced classification.
 In the AI Sandbox Breach, a configuration file with an API key is saved into the AI Playground.
 The developer sees a reusable sample. The security team sees a credential exposure risk.
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The configuration file matches the SQL Server Connection String credential type" %}
+There is a catch I only found while building the demo: SharePoint doesn't parse `.json` files, so Purview never classifies their content.
+A secret in a JSON, `.env` or similar config file stays invisible to content explorer and data risk assessments. The same connection string
+in an exported `.txt` file was found at once. Don't treat a clean result as proof that no secrets are stored, and keep secret scanning in
+your code repositories and pipelines too.
+
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The exported connection strings match the SQL Server Connection String credential type" %}
 
 This is not only an AI problem, but AI accelerates it: more experiments, more integrations, more quick prototypes.
 
@@ -153,7 +158,7 @@ how many have sensitive interactions, and which policies govern them.
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-05-activity-explorer-ai.webp" alt="AI activities tab in activity explorer showing a paste attempt to an AI site" caption="Activity explorer, AI activities: the paste attempt and the DLP rule match" %}
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-06-ai-observability.webp" alt="AI observability page in DSPM" caption="AI observability: the agents in use and their sensitive interactions" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-06-ai-observability.webp" alt="AI observability page in DSPM" caption="AI observability lists the agents from the Agent 365 registry: in my demo tenant, 670 catalog agents that users can turn on" %}
 
 ## From discovery to prioritization
 

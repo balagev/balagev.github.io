@@ -110,7 +110,7 @@ One recent change can make this step look broken. Since October 2026, a built-in
 If you want DLP incidents in Defender, turn the rule off under **Settings** → **Microsoft Defender XDR** → **Alert tuning**.
 The change can take an hour or more, and it applies only to new signals: in my tenant, a paste right after turning the rule off still became a behavior, and one about 90 minutes later became an incident.
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident grouping the demo DLP alerts" caption="The Defender portal groups the related DLP alerts into one incident" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident created from the demo DLP alert" caption="The DLP alert as an incident in the Defender portal, with the matched sensitive info types" %}
 
 <details markdown="1">
 <summary>KQL alternative: Advanced hunting</summary>

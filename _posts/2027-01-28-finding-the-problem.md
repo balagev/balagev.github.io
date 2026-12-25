@@ -139,7 +139,7 @@ A secret in a JSON, `.env` or similar config file stays invisible to content exp
 in an exported `.txt` file was found at once. Don't treat a clean result as proof that no secrets are stored, and keep secret scanning in
 your code repositories and pipelines too.
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the configuration file matched by a credential sensitive information type" caption="The exported connection strings match the SQL Server Connection String credential type" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-3/p3-04-credential-match.webp" alt="Content explorer showing the exported connection strings file matched by a credential sensitive information type" caption="The exported connection strings match the SQL Server Connection String credential type" %}
 
 This is not only an AI problem, but AI accelerates it: more experiments, more integrations, more quick prototypes.
 

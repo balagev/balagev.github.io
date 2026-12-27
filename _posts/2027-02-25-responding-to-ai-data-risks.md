@@ -179,7 +179,7 @@ and labels protect the file uploads.
 
 ## Step 6: user coaching
 
-Not every AI data risk should be handled like an attack. In the AI Sandbox Breach, Peter did not try to steal data. He tried to improve a document.
+Not every AI data risk should be handled like an attack. In the AI Sandbox Breach, Peter did not try to steal data. He tried to build a better prototype.
 
 A good response includes coaching:
 

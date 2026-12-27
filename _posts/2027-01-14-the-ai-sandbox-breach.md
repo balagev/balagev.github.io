@@ -71,7 +71,7 @@ The typical justification is familiar: *"We need realistic content to test the A
 That statement is technically understandable, and security-relevant.
 
 Because the site permissions are still broad, the AI Playground slowly becomes an unmanaged data lake of business-sensitive content.
-Some files are labeled. Some are not. Some contain personal data, some financial context, some internal operational details.
+Most files have no label. Some contain personal data, some financial context, some internal operational details.
 
 Nobody notices at first. There is no dramatic breach moment. There is only accumulation.
 
@@ -126,7 +126,7 @@ During a routine review, the security team looks at Data Security Posture Manage
 The AI Playground appears as a high-risk location. The signals are clear:
 
 - many sensitive documents are present,
-- some files are unlabeled,
+- most files are unlabeled,
 - permissions are too broad,
 - several files are accessible to more users than necessary,
 - an exported settings file matches a credential sensitive information type,

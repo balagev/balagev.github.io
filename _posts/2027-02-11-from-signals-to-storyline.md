@@ -94,13 +94,15 @@ Purview also includes **Security Copilot triage agents** for Data Loss Preventio
 They review incoming alerts, look at the sensitive content, the exfiltration risk and the policy involved,
 and sort the alerts into *Needs attention* and *Less urgent*, with an explanation of their reasoning.
 
-In the AI Sandbox Breach, this helps with the noise around the incident: alerts that involve confidential, labeled content
-rise to the top, while lower-value alerts from other policies drop down the list.
+In a busy queue, this helps with the noise: alerts with a higher content, exfiltration or policy risk rise to the top,
+while lower-risk alerts drop down the list.
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-06-triage-agent-queue.webp" alt="DLP alert queue sorted by the Security Copilot triage agent" caption="The DLP Triage Agent sorts the queue into Needs attention and Less urgent" %}
 
- Check which alert sources the agent supports in your tenant:
-it covers locations such as Exchange, SharePoint, OneDrive, Teams and devices, and some rule conditions are only partly triaged.
+Check which alert sources the agent supports. The documentation lists Exchange, SharePoint, OneDrive, Teams and devices,
+and device alerts need evidence collection turned on. The Edge for Business policy that blocked Peter's paste isn't on that list,
+so don't expect the agent to triage that alert. Some rule conditions are only partly triaged, and policies in simulation mode
+aren't triaged at all.
 
 DLP alerts also flow into the **Microsoft Defender portal**, where related alerts are grouped into incidents.
 If insider risk data sharing is turned on, the user's insider risk severity appears there too.

@@ -74,7 +74,8 @@ For the AI Playground, four signals matter most.
 The AI Playground contains a growing mix of documents: HR templates, customer reports, financial spreadsheets,
 internal architecture documents, backlog exports, support tickets and meeting notes.
 
-Some of these files already have sensitivity labels. Others are only detected through sensitive information types or trainable classifiers.
+Most of these files have no sensitivity label: the data risk assessment of my demo site counted 18 items, none of them as labeled.
+Purview can still detect the sensitive ones through sensitive information types or trainable classifiers.
 
 The value of posture management is that the team can see not only individual sensitive files, but **risky concentrations** of sensitive data.
 

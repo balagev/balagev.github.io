@@ -178,7 +178,7 @@ That intersection is where the real risk lives, and where the investigation shou
 
 1. The DSPM **objectives** page, with the oversharing objective opened.
 2. A **data risk assessment** for the AI Playground site.
-3. The sensitive files found in the site, including the configuration file that matches a credential type.
+3. The sensitive files found in the site, including the exported settings file that matches a credential type.
 4. The **AI activities** view in activity explorer, with the blocked paste event.
 5. **AI observability**, to show which agents could reach the content.
 

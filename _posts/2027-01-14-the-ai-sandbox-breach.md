@@ -111,9 +111,9 @@ into an external generative AI chatbot, to turn them into a clean table for his 
 This is the first visible event.
 
 Because the copied text contains payment card and bank account numbers, a Purview DLP policy enforced in the browser blocks or warns on the action.
-The user sees a message similar to: *"Your organization doesn't allow sharing this type of sensitive information with this AI app."*
+The user sees a message similar to: *"Blocked by your organization's policies. Complete with Microsoft 365 Copilot, the trusted AI chat companion for work."*
 
-{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-09-edge-paste-blocked.webp" alt="Microsoft Edge for Business blocks pasting sensitive text into an AI chatbot" caption="Microsoft Edge for Business stops the paste before the text leaves the browser" %}
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-2/p2-09-edge-paste-blocked.webp" alt="Microsoft Edge for Business blocks a prompt with sensitive text in ChatGPT" caption="Microsoft Edge for Business blocks the prompt before the text leaves the browser" %}
 
 Peter is confused. He does not think he is exfiltrating data. He thinks he is building a better prototype.
 
@@ -129,7 +129,7 @@ The AI Playground appears as a high-risk location. The signals are clear:
 - some files are unlabeled,
 - permissions are too broad,
 - several files are accessible to more users than necessary,
-- a configuration file matches a credential sensitive information type,
+- an exported settings file matches a credential sensitive information type,
 - at least one DLP event shows an attempted interaction with an external AI app.
 
 This is the moment when the situation changes.
@@ -204,7 +204,8 @@ results (which types match, with what confidence) can differ from what I show he
 
 Two details from my own test runs save a lot of time. Sign in to ChatGPT before you paste: a signed-out session sent the prompt in an
 encoded form that DLP didn't recognize, so it went through. And use ChatGPT for the demo: in my tenant, Gemini prompts went to an address
-the Edge policy didn't inspect, so they weren't blocked.
+the Edge policy didn't inspect, so they weren't blocked. Endpoint DLP blocked both cases in a second test tenant.
+Part 5 covers both policies, and the paste test needs one of them.
 
 <details markdown="1">
 <summary>PowerShell alternative</summary>

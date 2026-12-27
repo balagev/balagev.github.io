@@ -159,6 +159,9 @@ Many AI interactions happen in the browser, which makes browser-level protection
 Test each AI app you care about. In my demo tenant, the Edge policy blocked ChatGPT prompts only from a signed-in session,
 and Gemini prompts weren't blocked at all, because Gemini sent them to an address the policy didn't inspect.
 
+Endpoint DLP closed both gaps. In a second test tenant with full Microsoft 365 E5 licenses, it blocked the same paste in Gemini
+and in signed-out ChatGPT, because it checks the text at the moment of the paste, before the app sends anything.
+
 With **Adaptive Protection**, these controls can also react to user risk: for example, block-with-override for users with an elevated insider risk level.
 
 This addresses one of the most common Shadow AI patterns:

@@ -162,6 +162,8 @@ and Gemini prompts weren't blocked at all, because Gemini sent them to an addres
 Endpoint DLP closed both gaps. In a second test tenant with full Microsoft 365 E5 licenses, it blocked the same paste in Gemini
 and in signed-out ChatGPT, because it checks the text at the moment of the paste, before the app sends anything.
 
+{% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-5/p5-09-endpoint-dlp-block-gemini.webp" alt="Microsoft Purview message in Edge: pasting protected content into Gemini is blocked, and the prompt stays empty" caption="Endpoint DLP blocks the paste into Gemini before anything is sent" %}
+
 With **Adaptive Protection**, these controls can also react to user risk: for example, block-with-override for users with an elevated insider risk level.
 
 This addresses one of the most common Shadow AI patterns:

@@ -144,7 +144,7 @@ Security teams do not need more isolated alerts. They need context.
 Security Copilot helps analysts reason across signals from Purview, Defender, Entra, and other sources. It is now
 embedded in the Purview portal, and its agents (some still in preview) can triage DLP and Insider Risk Management alerts, sorting
 them into what needs attention now and what can wait. For organizations with Microsoft 365 E5 or E7, Security Copilot is included
-in the license, with a monthly compute allowance.
+in the license, with a monthly compute allowance. Microsoft is rolling this out in phases, so it may not be active in your tenant yet.
 
 The value is not only alert summarization. The value is turning scattered events into a storyline:
 

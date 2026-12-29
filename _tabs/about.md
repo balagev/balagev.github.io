@@ -60,4 +60,4 @@ All badges are on my [Credly profile](https://www.credly.com/users/balazs-vizi/b
 The views on this blog are my own and do not represent my employer. All scenarios use synthetic demo data.
 Product capabilities, names and licensing change often, so always check the current Microsoft documentation.
 
-I use AI tools (mainly Claude) to help with drafting, scripts and review. The tests, screenshots and conclusions come from my own tenants.
+I use AI tools to help with drafting, scripts and review. The tests, screenshots and conclusions come from my own tenants.

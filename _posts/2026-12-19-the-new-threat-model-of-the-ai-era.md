@@ -8,7 +8,7 @@ categories: [Data Security, AI-Ready Data Security]
 tags: [microsoft purview, security copilot, dspm, dlp, generative ai, ai security]
 image:
   path: /assets/img/posts/ai-ready-data-security/cover-part-1.webp
-  alt: "AI-Ready Data Security: Purview meets Security Copilot, Part 1"
+  alt: "The New Threat Model of the AI Era: AI-Ready Data Security, Part 1"
 ---
 
 {% include series-nav.html series="ai-ready-data-security" part=1 %}

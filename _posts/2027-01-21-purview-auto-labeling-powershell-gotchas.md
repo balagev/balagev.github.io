@@ -7,6 +7,9 @@ description: >-
 date: 2027-01-21 09:00:00 +0100
 categories: [Data Security, Microsoft Purview]
 tags: [microsoft purview, sensitivity labels, auto-labeling, powershell, information protection]
+image:
+  path: /assets/img/posts/purview-auto-labeling/cover-auto-labeling-gotchas.webp
+  alt: "6 things that broke my Purview auto-labeling script"
 ---
 I was building a Purview demo. The plan was simple: two SharePoint sites with HR and finance documents, fake Hungarian tax IDs in them, and an auto-labeling policy in simulation mode that finds them. One PowerShell script, created from the docs, should do it all.
 

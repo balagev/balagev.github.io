@@ -217,6 +217,7 @@ sensitive data from flowing into unmanaged AI apps.
 - [Security Copilot for Microsoft 365 E5 and E7 customers](https://learn.microsoft.com/copilot/security/security-copilot-inclusion)
 - [Learn about investigating DLP alerts](https://learn.microsoft.com/purview/dlp-alert-investigation-learn)
 - From the community: [Data Security Investigations – a first look](https://kusenberg.net/data-security-investigations-a-first-look) by Julian Kusenberg (Microsoft MVP)
+- From the community: [Purview Saw It. So Where Is My Alert?](https://kusenberg.net/purview-saw-it-so-where-is-my-alert) by Julian Kusenberg (Microsoft MVP)
 
 > The scenario in this series is fictionalized and uses only synthetic demo data. Product capabilities, names and
 > availability vary by tenant, license, preview status and configuration. Checked against Microsoft documentation in December 2026.

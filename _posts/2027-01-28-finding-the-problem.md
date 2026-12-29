@@ -205,6 +205,7 @@ sensitive data findings, user activity and oversharing, into a coherent incident
 - [Prevent oversharing with data risk assessments](https://learn.microsoft.com/purview/data-security-posture-management-oversharing)
 - [All credentials sensitive information type](https://learn.microsoft.com/purview/sit-defn-all-creds)
 - From the community: [Restricted Content Discovery Hid the File. The Agent Took Another Route.](https://kusenberg.net/restricted-content-discovery-hid-the-file-the-agent-took-another-route) by Julian Kusenberg (Microsoft MVP)
+- From the community: [Data Breaches Rarely Start With AI. But AI Can Make Them Faster](https://kusenberg.net/data-breaches-rarely-start-with-ai-but-ai-can-make-them-faster) by Julian Kusenberg (Microsoft MVP)
 
 > The scenario in this series is fictionalized and uses only synthetic demo data. Product capabilities, names and
 > availability vary by tenant, license, preview status and configuration. Checked against Microsoft documentation in December 2026.

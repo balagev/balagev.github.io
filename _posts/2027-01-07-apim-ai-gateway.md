@@ -6,6 +6,9 @@ description: >-
 date: 2027-01-07 09:00:00 +0100
 categories: [AI Security, Azure]
 tags: [azure api management, ai gateway, azure openai, managed identity, terraform, kql]
+image:
+  path: /assets/img/posts/apim-ai-gateway/cover-ai-gateway.webp
+  alt: "Two apps, one model, no keys: the gateway stops app-a with 429 and lets app-b through to the model"
 mermaid: true
 ---
 Two apps use the same model. On Monday the bill is higher than expected, and one of the apps gets "too many requests". Which one used up the quota?

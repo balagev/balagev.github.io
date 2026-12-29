@@ -38,7 +38,7 @@ flowchart LR
 ```
 
 - `counter-key` decides who shares a budget. Here it's the API Management subscription, so one per app.
-- Over the per-minute limit you get **429**. Over the daily quota you get **403**. An IP filter can give you a 403 too, so check the source.
+- Over the per-minute limit you get **429**. Over the daily quota you get **403** (from the docs, I didn't test this one). An IP filter can give you a 403 too, so check the source.
 - `estimate-prompt-tokens="true"` can stop a prompt before it reaches the model.
 
 The gateway also overwrites two things in the request: the maximum output length and the reasoning effort. An app can't ask for more than I allow.
@@ -53,7 +53,7 @@ The gateway also overwrites two things in the request: the maximum output length
 | Normal, 20 requests, both apps | 14 × 200, **6 × 429** | the model |
 | Wrong key | 401 | the gateway |
 | Too many tokens, app-a, 20 requests | 3 × 200, 17 × 429 | the gateway |
-| app-b at the same time | 3 × 200 | the model |
+| app-b, in the same minute | 3 × 200 | the model |
 | Streaming | 200 | the model |
 
 The budgets work. app-a was blocked from its fourth big request, and app-b didn't notice anything.
@@ -90,7 +90,7 @@ Run it in the Log Analytics workspace. In the Logs view of Application Insights 
 | backend | app-a | 3 |
 | backend | app-b | 3 |
 
-The first one is the gateway's token limit, `backend` is the model. Without this header I would have blamed my own policy for all 24.
+The first one is the gateway's token limit, `backend` is the model. Without this header I would have blamed my own policy for all 24. (The 18 is one more than in the first table: a small request from app-a, seconds later, hit the same limit.)
 
 ![Log Analytics query result: 18 requests stopped by the token limit handler for app-a, 3 backend responses each for app-a and app-b](/assets/img/posts/apim-ai-gateway/429-source.png){: width="1750" height="512" }
 _24 times 429, two different sources_

@@ -216,7 +216,7 @@ And this is how the new SITs look in the portal. The publisher column makes them
 
 The last script creates a DLP policy and an auto-labeling policy, both in simulation mode, both with high confidence, and both only for the site I name. There is no "all locations" default.
 
-If you script auto-labeling, read my earlier post first: [5 things that broke my Purview auto-labeling script](/posts/purview-auto-labeling-powershell-gotchas/). I use the same patterns here.
+If you script auto-labeling, read my earlier post first: [6 things that broke my Purview auto-labeling script](/posts/purview-auto-labeling-powershell-gotchas/). I use the same patterns here.
 
 Two small things went wrong on my first run:
 

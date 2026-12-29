@@ -6,6 +6,9 @@ description: >-
 date: 2026-12-21 16:00:00 +0100
 categories: [Data Security, Microsoft Purview]
 tags: [microsoft purview, dlp, entra id, powershell, generative ai, ai security]
+image:
+  path: /assets/img/posts/purview-app-dlp/cover-app-dlp.webp
+  alt: "A prompt with an IBAN is stopped by Purview DLP before it reaches the model"
 ---
 
 I recently vibe-coded a small AI app. It now refuses any prompt in which Microsoft Purview detects sensitive information

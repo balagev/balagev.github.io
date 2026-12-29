@@ -6,6 +6,9 @@ description: >-
 date: 2027-02-18 09:00:00 +0100
 categories: [Data Security, Microsoft Purview]
 tags: [microsoft purview, sensitive information types, dlp, auto-labeling, powershell, information protection]
+image:
+  path: /assets/img/posts/purview-custom-sit-as-code/cover-custom-sits.webp
+  alt: "A CSV becomes an XML rule package that recognizes a company tax number by its check digit"
 ---
 
 Purview knows a Hungarian TAJ number. It doesn't know a Hungarian company tax number.

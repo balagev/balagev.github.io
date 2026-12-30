@@ -35,6 +35,7 @@ I have been a Microsoft Certified Trainer since 2017. The certifications most re
 
 - **Microsoft Certified: Cybersecurity Architect Expert**
 - **Microsoft Certified: Azure Solutions Architect Expert**
+- **Microsoft Certified: Agentic DevOps Engineer Expert**
 - **Microsoft Certified: Information Security Administrator Associate** (Microsoft Purview)
 - **Microsoft Certified: Cloud and AI Security Engineer Associate**
 

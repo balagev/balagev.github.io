@@ -111,6 +111,8 @@ One recent change can make this step look broken. Since October 2026, a built-in
 *behaviors* instead of alerts: they stay in the Purview portal and in Advanced hunting (`BehaviorInfo`), but no alert or incident appears in Defender.
 If you want DLP incidents in Defender, turn the rule off under **Settings** → **Microsoft Defender XDR** → **Alert tuning**.
 The change can take an hour or more, and it applies only to new signals: in my tenant, a paste right after turning the rule off still became a behavior, and one about 90 minutes later became an incident.
+Julian Kusenberg looks at a related puzzle from the Purview side, where Audit shows a DLP rule match but the Alerts
+dashboard stays empty: [Purview Saw It. So Where Is My Alert?](https://kusenberg.net/purview-saw-it-so-where-is-my-alert)
 
 {% include screenshot.html src="/assets/img/posts/ai-ready-data-security/part-4/p4-07-defender-incident.webp" alt="Microsoft Defender incident created from the demo DLP alert" caption="The DLP alert as an incident in the Defender portal, with the matched sensitive info types" %}
 

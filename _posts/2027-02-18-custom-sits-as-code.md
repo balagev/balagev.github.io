@@ -58,7 +58,7 @@ One small trap: my first list had `FN` as a supporting keyword for the Firmenbuc
 A pattern that works in a regex tester can still be rejected at upload. These are the rules that mattered to me:
 
 - Exactly **one capturing group**. Everything else is `(?:...)`.
-- No `.*` or `.+`.
+- No `.*` or `.+` **inside a group**.
 - No `{0,m}` or `{1,m}` repeaters **inside a group**.
 
 I also keep `^`, `$` and lookarounds out, to stay on the safe side.
@@ -226,7 +226,7 @@ Two small things went wrong on my first run:
 - **`-GenerateAlert SiteAdmin` was rejected**, although Learn lists `SiteAdmin` as a valid value. The service wanted a real email address.
 - **The script didn't stop.** The DLP policy was there, but it had no rule, and everything after it ran as if nothing had happened, even with `$ErrorActionPreference = 'Stop'`. So now the script reads the rule back after creating it, and stops if it's missing.
 
-There is also one new trap with custom SITs. **Files that were already in SharePoint before the SIT existed haven't been checked for it.** Simulation works with the classification results that are already there, and restarting it doesn't reclassify anything. You have two ways out:
+There is also one new trap with custom SITs. **Files that were already in SharePoint before the SIT existed haven't been checked for it.** Auto-labeling simulation works with the classification results that are already there, and restarting it doesn't reclassify anything. You have two ways out:
 
 - Upload or edit the files after the SIT is in place. Good enough for a lab.
 - Run an on-demand classification scan. Check the cost estimate first, it can be pay-as-you-go. Also check your *active* policies: fresh results can trigger them, even if the policy you're testing is only in simulation.
@@ -239,7 +239,7 @@ It found **four matches: three tax numbers and one registration number**. That's
 
 {% include screenshot.html src="/assets/img/posts/purview-custom-sit-as-code/autolabel-items.webp" alt="Items to review tab with four Word files: tax-german-keyword, tax-hyphens, tax-plain and cg-prefix" caption="The four files I expected, and nothing else" %}
 
-The DLP simulation was a different story. Same site, same files, same condition, but after 17 hours it still had zero matches. No error, no warning. I ran `Set-DlpCompliancePolicy -StartSimulation $true`, waited two more hours, and still nothing.
+The DLP simulation was a different story. Same site, same files, same condition, but after 17 hours it still had zero matches. No error, no warning. I ran `Set-DlpCompliancePolicy -StartSimulation $true`, waited two more hours, and still nothing. Learn says a DLP simulation evaluates [existing SharePoint files too, and that it can run for up to 15 days](https://learn.microsoft.com/purview/dlp-simulation-mode-learn). So maybe I was just impatient. But on a site with eight files, I expected something sooner.
 
 So I uploaded one new Word file with a valid tax number. DLP found it in 35 seconds. The SIT and the rule were fine, then. The old files just weren't being scanned, and the portal gave a hint: the status for SharePoint was "Real-time".
 

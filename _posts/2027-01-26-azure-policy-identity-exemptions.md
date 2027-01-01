@@ -183,6 +183,7 @@ policyresources
 | mv-expand selector = resourceSelector.selectors
 | where tostring(selector.kind) in~ ("userPrincipalId", "groupPrincipalId")
 | project name,
+          scope = tostring(split(tolower(id), "/providers/microsoft.authorization/policyexemptions/")[0]),
           principalKind = tostring(selector.kind),
           principalsIn = selector["in"],
           principalsNotIn = selector["notIn"],

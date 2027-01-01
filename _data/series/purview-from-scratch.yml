@@ -1,0 +1,34 @@
+title: "Microsoft Purview from scratch"
+# Add this line when the lab repo is public (before Part 2, 2027-04-08):
+# demo_repo: https://github.com/balagev/purview-from-scratch-lab
+parts:
+  - title: "What is in Purview, and where do you start?"
+    url: /posts/purview-from-scratch-the-map/
+    planned: 2027-03-25
+  - title: "Build a small lab"
+    url: /posts/purview-from-scratch-build-the-lab/
+    planned: 2027-04-08
+  - title: "Teach Purview what sensitive means"
+    url: /posts/purview-from-scratch-sensitive-info-types/
+    planned: 2027-04-22
+  - title: "Sensitivity labels that people can use"
+    url: /posts/purview-from-scratch-sensitivity-labels/
+    planned: 2027-05-06
+  - title: "Let Purview label for you"
+    url: /posts/purview-from-scratch-automatic-labeling/
+    planned: 2027-05-20
+  - title: "Your first DLP policy"
+    url: /posts/purview-from-scratch-first-dlp-policy/
+    planned: 2027-06-03
+  - title: "DLP on the device and in the browser"
+    url: /posts/purview-from-scratch-endpoint-dlp/
+    planned: 2027-06-17
+  - title: "See what happened"
+    url: /posts/purview-from-scratch-see-what-happened/
+    planned: 2027-07-01
+  - title: "Insider risk and Adaptive Protection"
+    url: /posts/purview-from-scratch-insider-risk/
+    planned: 2027-07-15
+  - title: "From here to AI"
+    url: /posts/purview-from-scratch-from-here-to-ai/
+    planned: 2027-07-29

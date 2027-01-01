@@ -17,5 +17,7 @@
     {%- endif -%}
   {%- endfor -%}
   </ol>
+  {%- if s.demo_repo -%}
   <p class="series-nav-demo">Demo kit for the series: <a href="{{ s.demo_repo }}">{{ s.demo_repo | remove: "https://" }}</a></p>
+  {%- endif -%}
 </div>

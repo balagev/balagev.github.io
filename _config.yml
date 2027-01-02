@@ -14,9 +14,9 @@ timezone: Europe/Vienna
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Balazs Vizi # the main title
+title: Lab Notes from My Tenant # the main title
 
-tagline: Data security, cloud governance and AI-ready security on Microsoft # it will display as the subtitle
+tagline: Microsoft Purview and cloud security, tested by Balazs Vizi # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Practical articles, demos and talk material on Microsoft Purview, Security Copilot,
